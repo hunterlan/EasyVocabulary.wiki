@@ -9,4 +9,4 @@ On status 07.07.2019 - only 1 developer.
 # Do you want a monetezation?
 Probably but I have to pay for cloud resources.
 # Do you have a prototype? 
-Yes, it's the website. Link: [прототип](http://easyvocabulary.azurewebsites.net/)
+Yes, it's the website. Link: [prototype](http://easyvocabulary.azurewebsites.net/)
