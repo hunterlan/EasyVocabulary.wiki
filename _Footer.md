@@ -1,1 +1,1 @@
-In compling we trust ;)
+In compiling we trust ;)
